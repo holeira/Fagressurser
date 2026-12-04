@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Fagressurser – Håkon Olav Leira</title>
+  <style>
+    :root {
+      --blå: #1a3a5c;
+      --mellomblå: #2563a8;
+      --lyseblå: #dbeafe;
+      --grønn: #166534;
+      --grønnbg: #dcfce7;
+      --tekst: #1e293b;
+      --subtekst: #475569;
+      --kant: #cbd5e1;
+      --bg: #f8fafc;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--tekst);
+      min-height: 100vh;
+    }
+
+    header {
+      background: var(--blå);
+      color: white;
+      padding: 2rem 1.5rem 1.5rem;
+    }
+
+    header h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    header p {
+      font-size: 0.95rem;
+      opacity: 0.8;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+    }
+
+    .ingress {
+      font-size: 1rem;
+      color: var(--subtekst);
+      margin-bottom: 2rem;
+      line-height: 1.6;
+    }
+
+    .kort-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .kort {
+      background: white;
+      border: 1px solid var(--kant);
+      border-radius: 10px;
+      padding: 1.5rem;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      transition: box-shadow 0.15s, border-color 0.15s;
+    }
+
+    .kort:hover {
+      box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+      border-color: var(--mellomblå);
+    }
+
+    .kort-ikon {
+      font-size: 2rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .kort h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--mellomblå);
+    }
+
+    .kort p {
+      font-size: 0.875rem;
+      color: var(--subtekst);
+      line-height: 1.5;
+    }
+
+    .ki-varsel {
+      color: #b42318;
+      background: #fef3f2;
+      border-left: 4px solid #d92d20;
+      border-radius: 4px;
+      padding: 6px 10px;
+      margin: 0 0 1.5rem;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2.5rem 1rem 1.5rem;
+      font-size: 0.8rem;
+      color: var(--subtekst);
+    }
+
+    @media (max-width: 480px) {
+      header h1 { font-size: 1.4rem; }
+      .kort-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Fagressurser</h1>
+  <p>Håkon Olav Leira · Lungemedisinsk avdeling, St. Olavs hospital</p>
+</header>
+
+<main>
+  <p class="ki-varsel" role="note">⚠ Laget med hjelp av KI. Vurder kvaliteten og påliteligheten til innholdet før du bruker det. Kontroller ved å sjekke kildene.</p>
+
+  <p class="ingress">
+    Kliniske fagressurser for utredning og behandling av lungesykdom.
+    Sidene er beregnet for helsepersonell og er ikke offisielle retningslinjer.
+  </p>
+
+  <div class="kort-grid">
+
+    <a class="kort" href="https://holeira.github.io/Lungekreft/">
+      <div class="kort-ikon">🫁</div>
+      <h2>Lungekreft</h2>
+      <p>Utredning, stadieinndeling, behandling og oppfølging av lungekreft.</p>
+    </a>
+
+    <a class="kort" href="https://holeira.github.io/Lungeinfeksjoner/">
+      <div class="kort-ikon">🦠</div>
+      <h2>Lungeinfeksjoner</h2>
+      <p>Pneumoni, tuberkulose, soppinfeksjoner og andre lungeinfeksjoner.</p>
+    </a>
+
+    <a class="kort" href="https://holeira.github.io/ILD/">
+      <div class="kort-ikon">🔬</div>
+      <h2>ILD</h2>
+      <p>Interstitielle lungesykdommer – klassifikasjon, diagnostikk og behandling.</p>
+    </a>
+
+  </div>
+</main>
+
+<footer>
+  Håkon Olav Leira · St. Olavs hospital · Trondheim
+</footer>
+
+</body>
+</html>
